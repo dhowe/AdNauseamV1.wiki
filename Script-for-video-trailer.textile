@@ -1,7 +1,7 @@
 |_. Voice Over |_. Video/Image |
-| As data hording corporations keep sabotaging the constitution of a Do Not Track standard | Some headlines from the recent failures of the committee |
-| And ad networks keep selling our profiles far beyond our reach | maybe use some vintage video clip of slave trafficking, or other nefarious deal |
-| We are left no choice but to fight back | maybe clip from Spartacus |
+| As data hording corporations keep sabotaging the constitution of the Do Not Track standard | Some headlines from the recent failures of the committee |
+| And ad networks keep selling our profiles behind our backs | maybe use some vintage video clip of slave trafficking, or other shady nefarious deal |
+| We are left with no choice but to fight back | maybe clip from Spartacus |
 | From the studios who brought you TrackMeNot | screenshot of TrackMeNot logo / options screen |
 | The browser extension that keeps searching to obfuscate your search queries | a search box with rotating search queries |
 | comes yet another data obfuscation plugin | the word OBFUSCATION in the search box |
@@ -17,6 +17,7 @@
 | and install AdNauseam now | site opens, install button clicked, install screen opens |
 | spread the word and help us code
 as we work to make AdNauseam better and to bring it to more people and browsers | click on Github link, scroll through code, show issues, mainly the "Bring AdNauseam to Chrome" issue |
-| Finally, we would like to see a more constructive relationship between these Ad Networks and the rest of us. | ? |
+| Finally, to the ad networks we would like to say it is time to build a more constructive relationship between you and the rest of us. | ? |
 | We demand a renewed and sincere effort towards the constitution of a fair and respected Do Not Track standard | ? |
-| …until that day comes, be sure, we will keep pushing your buttons… all of them. | AdNauseam logo (animated) |
+| …until that day comes, be sure, we will keep pushing your buttons… all of them. | AdNauseam logo (animated) + credits |
+| | AdNauseam logo (animated) + credits | 
