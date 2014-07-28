@@ -1,0 +1,20 @@
+|_. Voice Over |_. Video/Image |
+| As data hording corporations keep sabotaging the constitution of a Do Not Track standard | Some headlines from the recent failures of the committee |
+| And ad networks keep selling our profiles far beyond our reach | maybe use some vintage video clip of slave trafficking, or other nefarious deal |
+| It is time for us to fight back | maybe clip from Spartacus |
+| From the studios who brought you TrackMeNot | screenshot of TrackMeNot logo / options screen |
+| The browser extensions that keeps searching to obfuscate your search queries | a search box with rotating search queries |
+| comes yet another data obfuscation plugin | the word OBFUSCATION in the search box |
+| AdNauseam | ADN logo |
+| clicking ads so you don't have to | tag line added under logo |
+| the AdNauseam plugin works in concert with your favorite adblocker | AdBlock plus image / screencast |
+| every ad blocked by AdBlock Plus | Ads disappearing from the page one by one |
+| is then silently clicked by AdNauseam | the ads from the previous screen being added to the ad viewer |
+| polluting your trackers data by virtually "liking" all ads | fast forward of the ad viewer being filled |
+| AdNauseam privately collects and visualizes your click stream over time, to give you a small glimpse of the data you passively generate  | running through the timeline |
+| AdNauseam works in the background and does not interfere with your browsing | mandatory cute overload scrolling or lolcats vid |
+| point your browser at ____url_____ | url on screen (maybe typed) |
+| and install AdNauseam now | site opens, install button clicked, install screen opens |
+| spread the word and help us code as we work to make AdNauseam better and to bring it to more people | click on Github link, scroll through code, show issues, mainly the "Bring AdNauseam to Chrome" issue |
+| Finally, we would like to see a more constructive relationship between us all and the Ad Networks, and so, we urge the Do Not Track committee to provide us with a fair and respected standard | ? |
+| And sure enough, until that day comes, we will keep pushing your buttons… all of them. | AdNauseam logo (animated) |
