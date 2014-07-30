@@ -17,7 +17,7 @@
 | and install AdNauseam now | site opens, install button clicked, install screen opens |
 | spread the word and help us code
 as we work to make AdNauseam better and to bring it to more people and browsers | click on Github link, scroll through code, show issues, mainly the "Bring AdNauseam to Chrome" issue |
-| Finally, to the ad networks we would like to say it is time to build a more constructive relationship between you and the rest of us. | ? |
-| We demand a renewed and sincere effort towards the constitution of a fair and respected Do Not Track standard | ? |
+| Finally, to the ad networks we would like to say it is time to be respectful of users' privacy expectations. | ? |
+| Let's work together to develop an honest and meaningful Do Not Track standard | ? |
 | …until that day comes, be sure, we will keep pushing your buttons… all of them. | AdNauseam logo (animated) + credits |
 | | AdNauseam logo (animated) + credits | 
