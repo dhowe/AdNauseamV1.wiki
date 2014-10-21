@@ -13,7 +13,7 @@
 | confusing your data trackers by virtually "liking" all ads. | fast forward of the ad viewer being filled |
 | Within your browser, the AdNauseam add-on collects and visualizes your click stream over time, giving you a small glimpse of the data you passively generate.  | running through the timeline |
 | AdNauseam works in the background and does not interfere with your browsing. | mandatory cute overload scrolling or lolcats vid |
-| Point your browser at dhowe.github.io/AdNauseam | url on screen (maybe typed) |
+| Point your browser at this URL | url on screen (maybe typed) |
 | and install AdNauseam now. | site opens, install button clicked, install screen opens |
 | spread the word and help us code
 as we work to make AdNauseam better and to bring it to more people and more browsers. | click on Github link, scroll through code, show issues, mainly the "Bring AdNauseam to Chrome" issue |
