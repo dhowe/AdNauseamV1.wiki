@@ -4,18 +4,25 @@
 
 We do not oppose online advertising categorically. We are bringing to light a system of advertising that has taken hold of the Net, whereby ads are just the tip of the iceberg and serve as a delivery system for a massive back-end surveillance architecture that tracks each one of us. To reiterate, it is not advertising we are protesting, but advertising insofar as it represents a dominant means of tracking.
 
-### How does AdNauseum work?
-answer
+###  What must advertisers do to win the trust of Internet users?
+There are various ways the status quo could be improved without damaging the Web ecosystem, e.g.: contextual advertising, genuine adoption of a meaningful Do Not Track standard (i.e. not merely Do Not Target), and client-side ad profiling (see Adnostic: http://crypto.stanford.edu/adnostic/). 
 
-### By visiting tons of ads all of a sudden am I not flagging myself as suspicious?
-answer
+### What made you choose data obfuscation as the strategy here?
 
-### Isn't this unethical?
-answer
+We believe obfuscation is an important form of resistance to data tyranny. It can frustrate surveillance, help users to express their discontent, and act as a communal, rather than merely individual, practice.  (For further discussion, see References [coming soon])
 
-### How can I trust you guys to not use my data?
-answer
+### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
 
-### What's the point? Wouldn't ad networks find ways to tell there are too many clicks?
-answer
+We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to influence and trick individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
 
+### This is interesting, do you know of other similar obfuscation initiatives along these lines?
+There are many such instance, both in digital media and beyond. Please see this [paper: http://firstmonday.org/article/view/3493/2955] for some examples.
+
+### Are you also tracking my clicks on your own servers?
+No, we do not collect any information whatsoever on users.
+
+### Who can tell that I’m using AdNauseam?
+
+Various parties who may be able to detect AdNauseam include website you visit, advertisers, ad networks, etc. (There are many parties behind the scenes of which we are not aware.) However, they would need to expend resource detect and filter. If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate our protest directly, unmediated by vested interests who claim to speak on our behalf.
+
+###
