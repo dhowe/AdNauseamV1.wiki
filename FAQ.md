@@ -19,7 +19,7 @@ We can't answer for Facebook's decisions to insert advertising material inadvert
 There are many such instance, both in digital media and beyond. Please see this [paper](http://firstmonday.org/article/view/3493/2955]) for some examples.
 
 ### Are you also tracking my clicks on your own servers?
-No, we do not collect any information whatsoever on users.
+No, we do not collect any information on users whatsoever.
 
 ### Who can tell that I’m using AdNauseam?
 
