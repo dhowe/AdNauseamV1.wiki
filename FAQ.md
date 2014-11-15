@@ -16,7 +16,7 @@ We believe obfuscation is an important form of resistance to data tyranny. It ca
 We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to influence and trick individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
 
 ### This is interesting, do you know of other similar obfuscation initiatives along these lines?
-There are many such instance, both in digital media and beyond. Please see this [paper: http://firstmonday.org/article/view/3493/2955] for some examples.
+There are many such instance, both in digital media and beyond. Please see this [paper](http://firstmonday.org/article/view/3493/2955]) for some examples.
 
 ### Are you also tracking my clicks on your own servers?
 No, we do not collect any information whatsoever on users.
@@ -25,4 +25,12 @@ No, we do not collect any information whatsoever on users.
 
 Various parties who may be able to detect AdNauseam include website you visit, advertisers, ad networks, etc. (There are many parties behind the scenes of which we are not aware.) However, they would need to expend resource detect and filter. If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate our protest directly, unmediated by vested interests who claim to speak on our behalf.
 
-###
+### Does AdNauseam's automatic ad clicking create billable events for advertisers?
+
+It depends on the advertising business model and the degree of effort they are willing to filter Some might, others would not. 
+
+### How does what the AdNauseam's clicking differ from 'click-fraud'?
+
+We understand what click-fraud is and do not believe we are engaging in it (nor do the lawyers we have consulted). Turning the tables, we would like to hear why someone holds that AdNauseam _does_ commit click fraud. Would they say the same of anyone who clicks on an ad in which they are not really interested?
+
+Click-Fraud:  "The practice of repeatedly clicking on an advertisement hosted on a website with the intention of generating revenue for the host site or draining revenue from the advertiser." (from http://clickfraud.org)
