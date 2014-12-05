@@ -23,7 +23,7 @@ No, we do not collect any information on users whatsoever.
 
 ### Who can tell that I’m using AdNauseam?
 
-Various parties who may be able to detect AdNauseam include website you visit, advertisers, ad networks, etc. (There are many parties behind the scenes of which we are not aware.) However, they would need to expend resource detect and filter. If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate our protest directly, unmediated by vested interests who claim to speak on our behalf.
+Various parties may be able to detect AdNauseam, including websites (with ads) that you visit, advertisers, and and ad-networks (there may be additional parties behind the scenes of which we are not aware.) If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate their dissatisfaction directly, unmediated by vested interests who might claim to speak on our behalf.
 
 ### Does AdNauseam's automatic ad clicking create billable events for advertisers?
 
