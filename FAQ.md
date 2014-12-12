@@ -2,7 +2,7 @@
 
 ### Do you oppose all advertising or only advertising you believe is abusive (e.g., tracking)?
 
-We do not oppose online advertising categorically. We are bringing to light a system of advertising that has taken hold of the Net, whereby ads are just the tip of the iceberg and serve as a delivery system for a massive back-end surveillance architecture that tracks each one of us. To reiterate, it is not advertising we are protesting, but advertising insofar as it represents a dominant means of tracking.
+We do not oppose online advertising categorically. We are bringing to light a system that has taken over the web, whereby ads are just the tip of the iceberg and serve as a delivery system for the massive back-end surveillance architecture that tracks us from site to site. To reiterate, it is not advertising we are protesting, but advertising insofar as it represents a dominant means of tracking.
 
 ###  What must advertisers do to win the trust of Internet users?
 There are various ways the status quo could be improved without damaging the Web ecosystem, e.g.: contextual advertising, genuine adoption of a meaningful Do Not Track standard (i.e. not merely Do Not Target), and client-side ad profiling (see Adnostic: http://crypto.stanford.edu/adnostic/). 
@@ -34,3 +34,10 @@ It depends on the advertising business model and the degree of effort they are w
 We understand what click-fraud is and do not believe we are engaging in it (nor do the lawyers we have consulted). Turning the tables, we would like to hear why someone holds that AdNauseam _does_ commit click fraud. Would they say the same of anyone who clicks on an ad in which they are not really interested?
 
 Click-Fraud:  "The practice of repeatedly clicking on an advertisement hosted on a website with the intention of generating revenue for the host site or draining revenue from the advertiser." (from http://clickfraud.org)
+
+
+How does AdNauseam click on ads? 
+
+AdNauseam loads detected ads in a sandboxed, invisible tab of the browser (via the [page-worker API](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/page-worker) in FireFox). By default, the outgoing request is stripped of all cookies and the 'referer' header is removed (these defaults can be adjusted in the 'Settings' menu). Though the returned page is loaded, it is restricted in a number of ways: popups, scripts (including JavaScript), Flash and other plugins are all disallowed, and all incoming cookies are ignored. The page does not show up in histroy or otherwise affect the browsing session.
+
+
