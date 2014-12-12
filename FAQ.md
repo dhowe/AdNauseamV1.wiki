@@ -11,10 +11,6 @@ There are various ways the status quo could be improved without damaging the Web
 
 We believe obfuscation is an important form of resistance to data tyranny. It can frustrate surveillance, help users to express their discontent, and act as a communal, rather than merely individual, practice.  (For further discussion, see References [coming soon])
 
-### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
-
-We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to influence and trick individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
-
 ### This is interesting, do you know of other similar obfuscation initiatives along these lines?
 There are many such instance, both in digital media and beyond. Please see this [paper](http://firstmonday.org/article/view/3493/2955]) for some examples.
 
@@ -36,8 +32,21 @@ We understand what click-fraud is and do not believe we are engaging in it (nor 
 Click-Fraud:  "The practice of repeatedly clicking on an advertisement hosted on a website with the intention of generating revenue for the host site or draining revenue from the advertiser." (from http://clickfraud.org)
 
 
-How does AdNauseam click on ads? 
+### How does AdNauseam click on ads? 
 
-AdNauseam loads detected ads in a sandboxed, invisible tab of the browser (via the [page-worker API](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/page-worker) in FireFox). By default, the outgoing request is stripped of all cookies and the 'referer' header is removed (these defaults can be adjusted in the 'Settings' menu). Though the returned page is loaded, it is restricted in a number of ways: popups, scripts (including JavaScript), Flash and other plugins are all disallowed, and all incoming cookies are ignored. The page does not show up in histroy or otherwise affect the browsing session.
+AdNauseam loads detected ads in a sandboxed, invisible tab of the browser (via the [page-worker API](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/page-worker) in FireFox). By default, the outgoing request is stripped of all cookies and the 'referer' header is removed (these defaults can be adjusted in the 'Settings' menu). Though the returned page is loaded, it is restricted in a number of ways: popups, scripts (including JavaScript), Flash and other plugins are all disallowed, and all incoming cookies are ignored. The page does not show up in history or otherwise affect the browsing session.
+
+### What is the "end goal" of AdNauseam? Confusing data so it becomes useless for advertisers and force them to react?
+
+Yes, a primary goal is to protecting user from privacy violations and other harms that might follow directly or indirectly from tracking to which they have not consented. Another goal is to provide a means for users to let advertisers know that they don’t think such a system is ok. So yes, we would love to advertisers to respond with constructive alternatives which respect the values and preferences of users, but we are not holding our breath -- it may be that very different ways of supporting online content will need to be developed. Thus the real end goal of AdNauseam is to make software like AdNauseam unnecessary.
+
+### Is there a business model behind AdNauseam? Do you consider yourself as a business, like Eyeo, or is it something used to make a political statement about the state of web advertising?
+
+There is no business model behind AdNauseam. It is simply an attempt by concerned individuals to address abuses against users by powerful corporate entities. The software is and will remain free and open-source and will never surreptitiously collect data on users.
+
+### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
+
+We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to confuse individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
+
 
 
