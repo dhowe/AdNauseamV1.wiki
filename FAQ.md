@@ -28,9 +28,9 @@ We understand what click-fraud is and do not believe we are engaging in it (nor 
 
 Click-Fraud:  "The practice of repeatedly clicking on an advertisement hosted on a website with the intention of generating revenue for the host site or draining revenue from the advertiser." (from http://clickfraud.org)
 
-### But what about "good" sites who don't track. Doesn't AdNauseam also block their ads.
+### But what about "good" sites who don't track their users. Doesn't AdNauseam also block their ads?
 
-Actually, blocking is controlled completely by the adblocker, not by AdNauseam. However we very much agree that users should be allowed to 'whitelist' whatever sites they like, and thus we will not support any adblockers that don't provide this functionality. To learn how to add a site to your whitelist (for AdBlock Plus/Edge), see this [page](http://www.peroro.net/2015/01/add-site-adblock-plus-whitelist.html)
+Actually, blocking is controlled completely by the adblocker, not by AdNauseam. We very much agree that users should be allowed to 'whitelist' whatever sites they want to support, and thus we will not configure AdNauseam to work with any adblockers that don't provide this functionality. To learn how to add a site to your whitelist (for AdBlock Plus or Edge), see this [page](http://www.peroro.net/2015/01/add-site-adblock-plus-whitelist.html).
 
 ### How does AdNauseam click on ads? 
 
