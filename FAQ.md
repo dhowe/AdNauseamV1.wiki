@@ -14,9 +14,6 @@ We believe obfuscation is an important form of resistance to data tyranny. It ca
 ### This is interesting, do you know of other similar obfuscation initiatives along these lines?
 There are many such instance, both in digital media and beyond. Please see this [paper](http://firstmonday.org/article/view/3493/2955]) for some examples.
 
-### Are you also tracking my clicks on your own servers?
-No, we do not collect any information on users whatsoever.
-
 ### Who can tell that I’m using AdNauseam?
 
 Various parties may be able to detect AdNauseam, including websites (with ads) that you visit, advertisers, and and ad-networks (there may be additional parties behind the scenes of which we are not aware.) If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate their dissatisfaction directly, unmediated by vested interests who might claim to speak on our behalf.
@@ -31,6 +28,9 @@ We understand what click-fraud is and do not believe we are engaging in it (nor 
 
 Click-Fraud:  "The practice of repeatedly clicking on an advertisement hosted on a website with the intention of generating revenue for the host site or draining revenue from the advertiser." (from http://clickfraud.org)
 
+### But what about "good" sites who don't track. Doesn't AdNauseam also block their ads.
+
+Actually, blocking is controlled completely by the adblocker, not by AdNauseam. However we very much agree that users should be allowed to 'whitelist' whatever sites they like, and thus we will not support any adblockers that don't provide this functionality. To learn how to add a site to your whitelist (for AdBlock Plus/Edge), see this [page](http://www.peroro.net/2015/01/add-site-adblock-plus-whitelist.html)
 
 ### How does AdNauseam click on ads? 
 
@@ -44,9 +44,19 @@ Yes, one goal of AdNauseam is protecting users from privacy violations and other
 
 There is no business model behind AdNauseam. It is simply an attempt by concerned individuals to address abuses against users by powerful corporate entities. The software is and will remain free and open-source and will never surreptitiously collect data on users.
 
+### Are you also tracking my clicks on your own servers?
+No, we do not collect any information on users whatsoever.
+
 ### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
 
 We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to confuse individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
+
+### Sometimes it appears that there are multiples of the same ad in the advault?
+
+This sometimes happens. AdNauseam tests for ad uniqueness of image-ads by comparing the URLs of the displayed image. However, some ad networks use different URLs in different ads for the same image resource (often, but not always, with some additional tracking data in the query-string). In such cases, there is no simple/efficient way for AdNauseam to recognize that the images are the "same". One proposal for how to deal with this was suggested [here](https://github.com/dhowe/AdNauseam/issues/192).
+
+
+
 
 
 
