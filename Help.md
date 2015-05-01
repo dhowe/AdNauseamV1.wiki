@@ -1,1 +1,1 @@
-help is needed
+See the [install page](https://github.com/dhowe/AdNauseam/wiki/Installing-AdNauseam) or the [FAQ](https://github.com/dhowe/AdNauseam/wiki/FAQ)
