@@ -43,7 +43,7 @@ Actually, blocking is controlled completely by the adblocker, not by AdNauseam. 
 
 ### How does AdNauseam click on ads? 
 
-AdNauseam loads detected ads in a sandboxed, invisible tab of the browser (via the [page-worker API](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/page-worker) in FireFox). By default, the outgoing request is stripped of all cookies and the 'referer' header is removed (these defaults can be adjusted in the 'Settings' menu). Though the returned page is loaded, it is restricted in a number of ways: popups, scripts (including JavaScript), Flash and other plugins are all disallowed, and all incoming cookies are ignored. The page does not show up in history or otherwise affect the browsing session.
+AdNauseam loads detected ads in a sandboxed, invisible tab of the browser (via the [page-worker API](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/page-worker) in FireFox). By default, the outgoing request is stripped of all cookies and the 'referer' header is removed (these defaults can be adjusted in the 'Settings' menu). Though the returned page is loaded, it is restricted in a number of ways. Popups, scripts (including JavaScript), Flash and other plugins are all disallowed, and all incoming cookies are ignored. The page does not show up in the browser's history or otherwise affect the browsing session.
 
 ### What is the "end goal" of AdNauseam? Confusing data so it becomes useless for advertisers and forces them to react?
 
@@ -55,6 +55,9 @@ There is no business model behind AdNauseam. It is simply an attempt by concerne
 
 ### Are you also tracking my clicks on your own servers?
 No, we do not collect any information on users whatsoever.
+
+### Does AdNauseam block ads or just hide them?
+Most adblockers (including AdBlock-Plus, AdBlock-Edge, uBlock, etc.) work via a combination of blocking and hiding strategies. Requests for some ads are blocked outright, while other ads (text-ads are a common example) are first downloaded, then made invisible on the page. This is also how AdNauseam works. In a small number of cases, however, in order to access the properties of the ad and display it to the user, AdNauseam must hide elements that the adblocker would otherwise block.  
 
 ### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
 
