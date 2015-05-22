@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+#### How do install AdNauseam in Firefox?
+
+1. First, make sure you have  [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge) or [Adblock Plus](https://addons.mozilla.org/en-us/firefox/addon/adblock-plus/) installed
+
+2. Download the <a href="http://rednoise.org/adnauseam/adnauseam.xpi">AdNauseam</a>  addon to your desktop
+
+3. Drag the downloaded .xpi file into your browser. Wait until prompted, then select 'Install Now'
+
 ### Do you oppose all advertising or only advertising you believe is abusive (e.g., tracking)?
 
 We do not oppose online advertising categorically. We are bringing to light a system that has taken over the web, whereby ads are just the tip of the iceberg and serve as a delivery system for the massive back-end surveillance architecture that tracks us from site to site. To reiterate, it is not advertising we are protesting, but advertising insofar as it represents a dominant means of tracking.
