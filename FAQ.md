@@ -56,7 +56,7 @@ There is no business model behind AdNauseam. It is simply an attempt by concerne
 ### Are you also tracking my clicks on your own servers?
 No, we do not collect any information on users whatsoever.
 
-### Does AdNauseam respect the browser's "[private-browsing mode](https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history)"? 
+### Does AdNauseam respect the browser's "[private-browsing](https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history) mode"? 
 Yes, AdNauseam does not detect, visit, or log any ads that occur on pages loaded in private-browsing windows.
 
 ### Does AdNauseam block ads or just hide them?
