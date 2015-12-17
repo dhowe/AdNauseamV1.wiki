@@ -24,6 +24,12 @@
 * [Is there a business model behind AdNauseam?](#is-there-a-business-model-behind-adnauseam-do-you-consider-yourself-a-business-or-is-it-solely-to-make-some-kind-of-a-statement-about-the-state-of-web-advertising)
 * [What about "Native Advertising?"](#are-you-concerned-that-ad-blocking-technology-is-part-of-the-reason-companies-like-facebook-are-so-keen-to-deploy-native-advertising----ads-that-masquerade-as-editorial-content)
 
+####Who?
+
+* [Daniel C Howe](#daniel-c-howe)
+* [Helen Nissenbaum](#helen-nissenbaum)
+* [Mushon Zer-Aviv](#mushon-zer-aviv)
+
 ##How?
 
 #### How do I install AdNauseam in Firefox?
@@ -103,3 +109,17 @@ There is no business model behind AdNauseam. It is simply an attempt by concerne
 #### Are you concerned that ad-blocking technology is part of the reason companies like Facebook are so keen to deploy "native advertising" -- ads that masquerade as editorial content?
 
 We can't answer for Facebook's decisions to insert advertising material inadvertently into other content, Media companies have utilized this approach before and will likely continue to attempt to confuse individuals into paying attention with new techniques, once resistance has developed to entrenched methods. In print media, some governments have found the practice sufficiently unethical to require publishers clearly to distinguish advertising from editorial content.
+
+##Who?
+
+####Daniel C Howe
+
+Daniel is an artist, researcher, critical technologist based in Hong Kong. He leads the development on AdNauseam. You can contact him on Twitter at [@danielchowe](http://twitter.com/danielchowe) or by email at daniel [@] rednoise.org
+
+####Helen Nissenbaum
+
+Helen is a leading scholar working on themes of digital privacy at NYU. She initiated the project and even wrote [a book inspired by it](https://mitpress.mit.edu/books/obfuscation). You can contact her at helen.nissenbaum [@] nyu.edu
+
+####Mushon Zer-Aviv
+
+Mushon is a designer, educator and media activist based in Tel Aviv. Mushon lead the design on AdNauseam. You can contact him on Twitter at [@mushon](http://twitter.com/mushon) or by email at mushon [@] shual.com
