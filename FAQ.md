@@ -2,12 +2,17 @@
 
 ### How do I install AdNauseam in Firefox?
 
-1. First, make sure you have [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge) or [Adblock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta) installed in Firefox. Please note that changes in AdBlock Plus 2.7 currently renders it incompatible with AdNauseam. We're looking into this issue, but in the meanwhile we encourage you to either use earlier [Adblock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta) versions or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
+1. First, make sure you have [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge)
 
-2. Next, download the <a href="http://rednoise.org/adnauseam/adnauseam.xpi">AdNauseam addon</a> to your desktop
+2. Next, install the <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/">AdNauseam addon</a> from our Mozilla page.
 
-3. Drag the downloaded .xpi file into your browser. Wait until prompted, then select 'Install Now'
+3. Click away…
 
+### Using other Ad Blockers with AdNAuseam ###
+
+Please note that changes in **AdBlock Plus** 2.7 currently renders it incompatible with AdNauseam. We're looking into this issue, but in the meanwhile we encourage you to either use earlier [Adblock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta) versions or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
+
+We're also working to find ways of making **uBlock** and other popular Ad Blockers compatible with AdNasueam towards the release of our the AdNauseam Chrome version.
 
 ### Do you oppose all advertising or only advertising you believe is abusive (e.g., tracking)?
 
