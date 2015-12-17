@@ -1,7 +1,7 @@
-#### How to install AdNauseam
+#### How do I install AdNauseam in Firefox?
 
-* First, install [AdBlock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) or [AdBlock Edge](https://addons.mozilla.org/en-US/firefox/addon/adblock-edge/)
+1. First, make sure you have [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge) installed
 
-* Then download [the XPI file](http://rednoise.org/adnauseam/adnauseam.xpi) from [http://adnauseam.io/](http://adnauseam.io/) and drag it into Firefox
+2. Next, install <a href="https://addons.mozilla.org/firefox/downloads/latest/585454/platform:3/addon-585454-latest.xpi?src=dp-btn-primary">AdNauseam</a>
 
-* On some platforms, you may need to restart Firefox
+3. Click away…
