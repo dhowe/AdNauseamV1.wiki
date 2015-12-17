@@ -2,7 +2,7 @@
 
 ### How do I install AdNauseam in Firefox?
 
-1. First, make sure you have  [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge) or [Adblock Plus](https://addons.mozilla.org/en-us/firefox/addon/adblock-plus/) installed in Firefox
+1. First, make sure you have [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge) or [Adblock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta) installed in Firefox. Please note that changes in AdBlock Plus 2.7 currently renders it incompatible with AdNauseam. We're looking into this issue, but in the meanwhile we encourage you to either use earlier [Adblock Plus](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta) versions or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
 
 2. Next, download the <a href="http://rednoise.org/adnauseam/adnauseam.xpi">AdNauseam addon</a> to your desktop
 
