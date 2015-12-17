@@ -18,7 +18,6 @@
 * [[Does AdNauseam block ads or just hide them?|does-adnauseam-block-ads-or-just-hide-them]]
 * [[What about "Native Advertising?"|are-you-concerned-that-ad-blocking-technology-is-part-of-the-reason-companies-like-facebook-are-so-keen-to-deploy-native-advertising----ads-that-masquerade-as-editorial-content]]
 * [[Sometimes it appears that there are multiples of the same ad in the advault?|sometimes-it-appears-that-there-are-multiples-of-the-same-ad-in-the-advault]]
-* [[|]]
 
 ### How do I install AdNauseam in Firefox?
 
