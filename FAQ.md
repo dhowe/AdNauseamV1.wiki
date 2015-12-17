@@ -3,7 +3,7 @@
 ####How?
 
 * [How do I install AdNauseam in Firefox?](#how-do-i-install-adnauseam-in-firefox)
-* [Using other Ad Blockers with AdNAuseam](#using-other-ad-blockers-with-adnauseam)
+* [Using other Ad Blockers with AdNauseam](#using-other-ad-blockers-with-adnauseam)
 * [Who can tell that I’m using AdNauseam?](#who-can-tell-that-im-using-adnauseam)
 * [Does AdNauseam's automatic ad clicking create billable events for advertisers?](#does-adnauseams-automatic-ad-clicking-create-billable-events-for-advertisers)
 * [How does AdNauseam click on ads?](#how-does-adnauseam-click-on-ads)
