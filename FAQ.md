@@ -80,9 +80,9 @@ There are various ways the status quo could be improved without damaging the Web
 We believe obfuscation is an important form of resistance to data tyranny. It can frustrate surveillance, help users to express their discontent, and act as a communal, rather than merely individual, practice.  (For further discussion, see References [coming soon])
 
 #### This is interesting, do you know of other similar obfuscation initiatives along these lines?
-There are many such instance, both in digital media and beyond. Please see this [paper](http://firstmonday.org/article/view/3493/2955]) for some examples. 
+There are many such instance, both in digital media and beyond. Please see the following papers ([1](http://firstmonday.org/article/view/3493/2955), [2](http://www.aprja.net/?p=2510)) for a range of examples. 
 
-#### How does what the AdNauseam's clicking differ from 'click-fraud'?
+#### How does AdNauseam's clicking differ from 'click-fraud'?
 
 We understand what click-fraud is and do not believe we are engaging in it (nor do the lawyers we have consulted). Turning the tables, we would like to hear why someone holds that AdNauseam _does_ commit click fraud. Would they say the same of anyone who clicks on an ad in which they are not really interested?
 
