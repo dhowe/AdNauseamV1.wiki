@@ -42,17 +42,9 @@
 
 #### Using other Adblockers with AdNauseam
 
-Please note that changes in **AdBlock Plus** 2.7 currently render it incompatible with AdNauseam. We're looking into this issue, but in the meantime we encourage you to either use [earlier Adblock Plus versions](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/2.6.11) or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
+Please note that changes in **AdBlock Plus** after version 2.6.11 make it incompatible with AdNauseam. We're looking into this issue, but in the meantime we encourage you to either use [earlier Adblock Plus versions](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/2.6.11) or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
 
 We're also working to find ways of making **uBlock** and other popular Adblockers compatible with AdNauseam as we move toward the release of AdNauseam for Chrome.
-
-#### Who can tell that I’m using AdNauseam?
-
-Various parties may be able to detect AdNauseam, including websites (with ads) that you visit, advertisers, and and ad-networks (there may be additional parties behind the scenes of which we are not aware.) If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate their dissatisfaction directly, unmediated by vested interests who might claim to speak on our behalf.
-
-#### Does AdNauseam's automatic ad clicking create billable events for advertisers?
-
-It depends on the advertising business model and the degree of effort they are willing to filter Some might, others would not.
 
 #### How does AdNauseam click on ads? 
 
@@ -66,6 +58,14 @@ Yes, AdNauseam does not detect, visit, or log any ads that occur on pages loaded
 
 #### Does AdNauseam block ads or just hide them?
 Most adblockers (including AdBlock-Plus, AdBlock-Edge, uBlock, etc.) work via a combination of blocking and hiding strategies. Requests for some ads are blocked outright, while other ads (text-ads are a common example) are first downloaded, then made invisible on the page. This is also how AdNauseam works. In a small number of cases, however, in order to access the properties of the ad and display it to the user, AdNauseam must hide elements that the adblocker would otherwise block.  
+
+#### Who can tell that I’m using AdNauseam?
+
+Various parties may be able to detect AdNauseam, including websites (with ads) that you visit, advertisers, and and ad-networks (there may be additional parties behind the scenes of which we are not aware.) If they detect enough users, we hope they will get the message. AdNauseam and systems like it allow users to communicate their dissatisfaction directly, unmediated by vested interests who might claim to speak on our behalf.
+
+#### Does AdNauseam's automatic ad clicking create billable events for advertisers?
+
+It depends on the advertising business model and the degree of effort they are willing to filter Some might, others would not.
 
 #### Sometimes it appears that there are multiples of the same ad in the advault?
 
