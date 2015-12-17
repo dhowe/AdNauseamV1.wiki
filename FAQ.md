@@ -114,7 +114,7 @@ We can't answer for Facebook's decisions to insert advertising material inadvert
 
 ####Daniel C Howe
 
-Daniel is an artist, researcher, critical technologist based in Hong Kong. He leads the development on AdNauseam. You can contact him on Twitter at [@danielchowe](http://twitter.com/danielchowe) or by email at daniel [@] rednoise.org
+Daniel is an artist, researcher and critical technologist based in Hong Kong. He leads the development on AdNauseam. You can contact him on Twitter at [@danielchowe](http://twitter.com/danielchowe) or by email at daniel [@] rednoise.org
 
 ####Helen Nissenbaum
 
@@ -122,4 +122,4 @@ Helen is a leading scholar working on themes of digital privacy at NYU. She init
 
 ####Mushon Zer-Aviv
 
-Mushon is a designer, educator and media activist based in Tel Aviv. Mushon lead the design on AdNauseam. You can contact him on Twitter at [@mushon](http://twitter.com/mushon) or by email at mushon [@] shual.com
+Mushon is a designer, educator and media activist based in Tel Aviv. Mushon leads the design on AdNauseam. You can contact him on Twitter at [@mushon](http://twitter.com/mushon) or by email at mushon [@] shual.com
