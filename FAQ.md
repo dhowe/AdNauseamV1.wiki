@@ -4,7 +4,7 @@
 
 1. First, make sure you have [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge)
 
-2. Next, install the <a href="https://addons.mozilla.org/en-US/firefox/addon/adnauseam/">AdNauseam addon</a> from our Mozilla page.
+2. Next, install the <a href="https://addons.mozilla.org/firefox/downloads/latest/585454/platform:3/addon-585454-latest.xpi?src=dp-btn-primary">AdNauseam addon</a>.
 
 3. Click away…
 
