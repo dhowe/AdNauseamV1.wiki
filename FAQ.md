@@ -10,7 +10,7 @@
 
 ### Using other Adblockers with AdNauseam ###
 
-Please note that changes in **AdBlock Plus** 2.7 currently render it incompatible with AdNauseam. We're looking into this issue, but in the meanwhile we encourage you to either use [earlier Adblock Plus versions](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta)  or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
+Please note that changes in **AdBlock Plus** 2.7 currently render it incompatible with AdNauseam. We're looking into this issue, but in the meantime we encourage you to either use [earlier Adblock Plus versions](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/?page=1#version-2.6.13.4093-beta)  or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
 
 We're also working to find ways of making **uBlock** and other popular Adblockers compatible with AdNauseam as we move toward the release of AdNauseam for Chrome.
 
