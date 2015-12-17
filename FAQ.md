@@ -3,13 +3,13 @@
 ####How?
 
 * [How do I install AdNauseam in Firefox?](#how-do-i-install-adnauseam-in-firefox)
-* [Using other Ad Blockers with AdNauseam](#using-other-ad-blockers-with-adnauseam)
-* [Who can tell that I’m using AdNauseam?](#who-can-tell-that-im-using-adnauseam)
-* [Does AdNauseam's automatic ad clicking create billable events for advertisers?](#does-adnauseams-automatic-ad-clicking-create-billable-events-for-advertisers)
 * [How does AdNauseam click on ads?](#how-does-adnauseam-click-on-ads)
 * [Are you also tracking my clicks on your own servers?](#are-you-also-tracking-my-clicks-on-your-own-servers)
 * [Does AdNauseam respect the browser's "private-browsing mode"?](#does-adnauseam-respect-the-browsers-private-browsing-mode)
 * [Does AdNauseam block ads or just hide them?](#does-adnauseam-block-ads-or-just-hide-them)
+* [Using other Ad Blockers with AdNauseam](#using-other-ad-blockers-with-adnauseam)
+* [Who can tell that I’m using AdNauseam?](#who-can-tell-that-im-using-adnauseam)
+* [Does AdNauseam's automatic ad clicking create billable events for advertisers?](#does-adnauseams-automatic-ad-clicking-create-billable-events-for-advertisers)
 * [Sometimes it appears that there are multiples of the same ad in the advault?](#sometimes-it-appears-that-there-are-multiples-of-the-same-ad-in-the-advault)
 
 ####Why?
