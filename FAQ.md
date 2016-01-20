@@ -40,7 +40,7 @@
 
 3. Click away…
 
-#### Using other Adblockers with AdNauseam
+#### Using other Ad Blockers with AdNauseam
 
 Please note that changes in **AdBlock Plus** after version 2.6.11 make it incompatible with AdNauseam. We're looking into this issue, but in the meantime we encourage you to either use [earlier Adblock Plus versions](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/versions/2.6.11) or the latest version of [AdBlock Edge](https://addons.mozilla.org/en-us/firefox/addon/adblock-edge).
 
