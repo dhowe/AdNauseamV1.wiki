@@ -7,7 +7,7 @@
 | comes yet another data obfuscation plugin. | the word OBFUSCATION in the search box |
 | AdNauseam | ADN logo |
 | clicking ads, so you don't have to. | tag line added under logo |
-| The AdNauseam plugin works in concert with your favorite ad blocker. | AdBlock plus image / screencast |
+| The AdNauseam plugin **is a special kind of** ad blocker. | AdBlock plus image / screencast |
 | Every ad blocked | Ads disappearing from the page one by one |
 | is then silently clicked by AdNauseam, | the ads from the previous screen being added to the ad viewer |
 | confusing your data trackers by virtually "liking" all ads. | fast forward of the ad viewer being filled |
